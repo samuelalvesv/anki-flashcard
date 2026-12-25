@@ -1,0 +1,18 @@
+{
+  "deck_name": "Inglês",
+  "preset_name": "Inglês — FSRS Imersão",
+  "daily_limits": {
+    "new_cards_per_day": 10,
+    "new_cards_note": "5 novas notas/dia × 2 cards por nota = 10 cards novos/dia em regime contínuo com Bury Siblings ativo.",
+    "max_reviews_per_day": 9999
+  },
+  "burying": {
+    "bury_new_siblings": true,
+    "bury_review_siblings": true,
+    "bury_interday_learning_siblings": true
+  },
+  "fsrs": {
+    "enabled": true,
+    "desired_retention": 0.9
+  }
+}

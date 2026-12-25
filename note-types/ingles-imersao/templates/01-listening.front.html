@@ -1,0 +1,30 @@
+{{#AudioFrase}}
+<div class="anki-card anki-card--listening">
+  <div class="card-meta">
+    <span class="badge badge--listening">Listening</span>
+    <span class="badge badge--accent">UK</span>
+  </div>
+
+  <div class="listening-stage">
+    <div class="audio-hero">
+      {{AudioFrase}}
+    </div>
+    <p class="prompt-hint">Ouça a frase e tente lembrar o significado</p>
+  </div>
+</div>
+{{/AudioFrase}}
+{{^AudioFrase}}{{#AudioPalavra}}
+<div class="anki-card anki-card--listening">
+  <div class="card-meta">
+    <span class="badge badge--listening">Listening</span>
+    <span class="badge badge--accent">UK</span>
+  </div>
+
+  <div class="listening-stage">
+    <div class="audio-hero">
+      {{AudioPalavra}}
+    </div>
+    <p class="prompt-hint">Ouça a palavra e tente lembrar o significado</p>
+  </div>
+</div>
+{{/AudioPalavra}}{{/AudioFrase}}

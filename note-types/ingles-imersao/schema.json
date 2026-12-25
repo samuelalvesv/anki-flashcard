@@ -1,0 +1,76 @@
+{
+  "model_name": "Inglês Imersão",
+  "is_cloze": false,
+  "sort_field": "Palavra",
+  "accent": "en-GB",
+  "theme": "dark-only",
+  "css": "style.css",
+  "in_order_fields": [
+    "Palavra",
+    "IPA",
+    "AudioPalavra",
+    "Frase",
+    "AudioFrase",
+    "DefinicaoEN",
+    "TraducaoPT",
+    "Imagem",
+    "Notas",
+    "Fonte"
+  ],
+  "field_roles": {
+    "Palavra": {
+      "description": "Palavra ou expressão alvo em inglês (campo chave para detecção de duplicatas).",
+      "sources": ["Yomitan", "AnkiMCP"]
+    },
+    "IPA": {
+      "description": "Transcrição fonética em inglês britânico (UK / en-GB).",
+      "sources": ["Yomitan", "AnkiMCP"]
+    },
+    "AudioPalavra": {
+      "description": "Áudio da palavra isolada em inglês britânico (fallback US se ausente).",
+      "sources": ["Yomitan", "AnkiMCP"]
+    },
+    "Frase": {
+      "description": "Frase completa de contexto com a palavra-alvo destacada em <b>...</b>.",
+      "sources": ["asbplayer", "AnkiMCP"]
+    },
+    "AudioFrase": {
+      "description": "Áudio nativo da frase capturado do vídeo.",
+      "sources": ["asbplayer"]
+    },
+    "DefinicaoEN": {
+      "description": "Definição curta em inglês simples (nível A1–A2 / learner-friendly).",
+      "sources": ["AnkiMCP", "Yomitan"]
+    },
+    "TraducaoPT": {
+      "description": "Tradução contextualizada em PT-BR (exibida recolhida por padrão).",
+      "sources": ["AnkiMCP"]
+    },
+    "Imagem": {
+      "description": "Screenshot do vídeo (exibida somente no verso).",
+      "sources": ["asbplayer"]
+    },
+    "Notas": {
+      "description": "Observações opcionais (classe gramatical, collocations, diferença UK/US).",
+      "sources": ["AnkiMCP"]
+    },
+    "Fonte": {
+      "description": "Origem do card (título do vídeo, canal ou episódio).",
+      "sources": ["asbplayer", "AnkiMCP"]
+    }
+  },
+  "card_templates": [
+    {
+      "name": "Listening",
+      "front": "templates/01-listening.front.html",
+      "back": "templates/01-listening.back.html",
+      "conditional_on": "AudioFrase || AudioPalavra"
+    },
+    {
+      "name": "Reconhecimento",
+      "front": "templates/02-reconhecimento.front.html",
+      "back": "templates/02-reconhecimento.back.html",
+      "conditional_on": "Palavra"
+    }
+  ]
+}

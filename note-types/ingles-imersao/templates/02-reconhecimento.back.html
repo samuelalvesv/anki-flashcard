@@ -1,0 +1,65 @@
+<div class="anki-card anki-card--recognition">
+  <div class="card-meta">
+    <span class="badge badge--recognition">Reconhecimento</span>
+    <span class="badge badge--accent">UK</span>
+  </div>
+
+  <div class="word-block">
+    <h1 class="word">{{Palavra}}</h1>
+    {{#IPA}}<p class="ipa">{{IPA}}</p>{{/IPA}}
+  </div>
+
+  {{#Frase}}
+  <div class="sentence-block">
+    <p class="sentence">{{Frase}}</p>
+  </div>
+  {{/Frase}}
+
+  <div class="audio-row">
+    {{#AudioPalavra}}
+    <div class="audio-pill">
+      {{AudioPalavra}}
+      <span class="audio-label">Palavra</span>
+    </div>
+    {{/AudioPalavra}}
+    {{#AudioFrase}}
+    <div class="audio-pill">
+      {{AudioFrase}}
+      <span class="audio-label">Frase</span>
+    </div>
+    {{/AudioFrase}}
+  </div>
+
+  <hr class="divider">
+
+  {{#DefinicaoEN}}
+  <div class="definition-block">
+    <span class="section-label">Definition (EN)</span>
+    <div class="definition-en">{{DefinicaoEN}}</div>
+  </div>
+  {{/DefinicaoEN}}
+
+  {{#TraducaoPT}}
+  <details class="pt-spoiler">
+    <summary>Tradução (PT-BR)</summary>
+    <div class="pt-content">{{TraducaoPT}}</div>
+  </details>
+  {{/TraducaoPT}}
+
+  {{#Imagem}}
+  <div class="media-frame">
+    {{Imagem}}
+  </div>
+  {{/Imagem}}
+
+  {{#Notas}}
+  <div class="notes-block">
+    <span class="section-label">Notas</span>
+    <div>{{Notas}}</div>
+  </div>
+  {{/Notas}}
+
+  {{#Fonte}}
+  <div class="source-footer">{{Fonte}}</div>
+  {{/Fonte}}
+</div>

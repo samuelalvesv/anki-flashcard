@@ -1,0 +1,33 @@
+{{#Palavra}}
+<div class="anki-card anki-card--recognition">
+  <div class="card-meta">
+    <span class="badge badge--recognition">Reconhecimento</span>
+    <span class="badge badge--accent">UK</span>
+  </div>
+
+  <div class="word-block">
+    <h1 class="word">{{Palavra}}</h1>
+  </div>
+
+  {{#Frase}}
+  <div class="sentence-block">
+    <p class="sentence">{{Frase}}</p>
+  </div>
+  {{/Frase}}
+
+  <div class="audio-row">
+    {{#AudioPalavra}}
+    <div class="audio-pill">
+      {{AudioPalavra}}
+      <span class="audio-label">Palavra</span>
+    </div>
+    {{/AudioPalavra}}
+    {{#AudioFrase}}
+    <div class="audio-pill">
+      {{AudioFrase}}
+      <span class="audio-label">Frase</span>
+    </div>
+    {{/AudioFrase}}
+  </div>
+</div>
+{{/Palavra}}

@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Preview — Inglês Imersão (AnkiWeb-first Dark)</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Estilos exclusivos da página de preview local (não vão para o Anki) */
+    .preview-toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 16px;
+      background-color: #090c11;
+      border-bottom: 1px solid #1e2636;
+    }
+
+    .preview-group {
+      display: inline-flex;
+      gap: 6px;
+      padding: 4px;
+      background-color: #141923;
+      border: 1px solid #252e40;
+      border-radius: 10px;
+    }
+
+    .preview-btn {
+      border: 0;
+      background: transparent;
+      color: #94a3b8;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+
+    .preview-btn.active {
+      background-color: #253047;
+      color: #f8fafc;
+    }
+
+    .preview-viewport {
+      margin: 24px auto;
+      transition: width 0.2s ease;
+      width: 100%;
+    }
+
+    .preview-viewport.is-mobile {
+      width: 390px;
+      max-width: 100%;
+      border: 1px solid #252e40;
+      border-radius: 26px;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+    }
+
+    .preview-pane {
+      display: none;
+    }
+
+    .preview-pane.active {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-toolbar">
+    <div class="preview-group" role="group" aria-label="Tipo de Card">
+      <button class="preview-btn active" data-card="listening">Card 1: Listening</button>
+      <button class="preview-btn" data-card="recognition">Card 2: Reconhecimento</button>
+    </div>
+    <div class="preview-group" role="group" aria-label="Lado do Card">
+      <button class="preview-btn active" data-side="front">Frente</button>
+      <button class="preview-btn" data-side="back">Verso</button>
+    </div>
+    <div class="preview-group" role="group" aria-label="Dispositivo">
+      <button class="preview-btn active" data-device="desktop">Desktop</button>
+      <button class="preview-btn" data-device="mobile">Mobile (390px)</button>
+    </div>
+  </div>
+
+  <div class="preview-viewport" id="viewport">
+    <!-- CARD 1: LISTENING — FRENTE -->
+    <div class="card preview-pane active" id="pane-listening-front">
+      <div class="anki-card anki-card--listening">
+        <div class="card-meta">
+          <span class="badge badge--listening">Listening</span>
+          <span class="badge badge--accent">UK</span>
+        </div>
+
+        <div class="listening-stage">
+          <div class="audio-hero">
+            <a class="replay-button" href="#play" onclick="return false;" aria-label="Reproduzir áudio da frase">
+              <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="29"></circle><path d="M26 20 L48 32 L26 44 Z"></path></svg>
+            </a>
+          </div>
+          <p class="prompt-hint">Ouça a frase e tente lembrar o significado</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 1: LISTENING — VERSO -->
+    <div class="card preview-pane" id="pane-listening-back">
+      <div class="anki-card anki-card--listening">
+        <div class="card-meta">
+          <span class="badge badge--listening">Listening</span>
+          <span class="badge badge--accent">UK</span>
+        </div>
+
+        <div class="word-block">
+          <h1 class="word">commute</h1>
+          <p class="ipa">/kəˈmjuːt/</p>
+        </div>
+
+        <div class="sentence-block">
+          <p class="sentence">I <b>commute</b> to London by train every morning.</p>
+        </div>
+
+        <div class="audio-row">
+          <div class="audio-pill">
+            <a class="replay-button" href="#play-word" onclick="return false;" aria-label="Ouvir palavra">
+              <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="29"></circle><path d="M26 20 L48 32 L26 44 Z"></path></svg>
+            </a>
+            <span class="audio-label">Palavra</span>
+          </div>
+          <div class="audio-pill">
+            <a class="replay-button" href="#play-sentence" onclick="return false;" aria-label="Ouvir frase">
+              <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="29"></circle><path d="M26 20 L48 32 L26 44 Z"></path></svg>
+            </a>
+            <span class="audio-label">Frase</span>
+          </div>
+        </div>
+
+        <hr class="divider">
+
+        <div class="definition-block">
+          <span class="section-label">Definition (EN)</span>
+          <div class="definition-en">To travel regularly between your home and your place of work.</div>
+        </div>
+
+        <details class="pt-spoiler">
+          <summary>Tradução (PT-BR)</summary>
+          <div class="pt-content">
+            <strong>Deslocar-se</strong> (ir e voltar do trabalho todos os dias).<br>
+            <em>"Eu vou trabalhar em Londres de trem todas as manhãs."</em>
+          </div>
+        </details>
+
+        <div class="media-frame">
+          <svg width="520" height="240" viewBox="0 0 520 240" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto;border-radius:12px;border:1px solid #252e40;display:block;margin:0 auto;">
+            <rect width="520" height="240" fill="#1b2434"/>
+            <circle cx="260" cy="100" r="34" fill="#25344d"/>
+            <text x="260" y="106" text-anchor="middle" fill="#38bdf8" font-family="sans-serif" font-size="14" font-weight="600">FRAME</text>
+            <text x="260" y="165" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="13">Screenshot do vídeo capturado pelo asbplayer</text>
+          </svg>
+        </div>
+
+        <div class="notes-block">
+          <span class="section-label">Notas</span>
+          <div>Verbo regular (<em>commuted</em>). Também usado como substantivo: <em>a long commute</em>.</div>
+        </div>
+
+        <div class="source-footer">BBC Learning English — Daily Routine in London</div>
+      </div>
+    </div>
+
+    <!-- CARD 2: RECONHECIMENTO — FRENTE -->
+    <div class="card preview-pane" id="pane-recognition-front">
+      <div class="anki-card anki-card--recognition">
+        <div class="card-meta">
+          <span class="badge badge--recognition">Reconhecimento</span>
+          <span class="badge badge--accent">UK</span>
+        </div>
+
+        <div class="word-block">
+          <h1 class="word">commute</h1>
+        </div>
+
+        <div class="sentence-block">
+          <p class="sentence">I <b>commute</b> to London by train every morning.</p>
+        </div>
+
+        <div class="audio-row">
+          <div class="audio-pill">
+            <a class="replay-button" href="#play-word" onclick="return false;" aria-label="Ouvir palavra">
+              <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="29"></circle><path d="M26 20 L48 32 L26 44 Z"></path></svg>
+            </a>
+            <span class="audio-label">Palavra</span>
+          </div>
+          <div class="audio-pill">
+            <a class="replay-button" href="#play-sentence" onclick="return false;" aria-label="Ouvir frase">
+              <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="29"></circle><path d="M26 20 L48 32 L26 44 Z"></path></svg>
+            </a>
+            <span class="audio-label">Frase</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 2: RECONHECIMENTO — VERSO -->
+    <div class="card preview-pane" id="pane-recognition-back">
+      <div class="anki-card anki-card--recognition">
+        <div class="card-meta">
+          <span class="badge badge--recognition">Reconhecimento</span>
+          <span class="badge badge--accent">UK</span>
+        </div>
+
+        <div class="word-block">
+          <h1 class="word">commute</h1>
+          <p class="ipa">/kəˈmjuːt/</p>
+        </div>
+
+        <div class="sentence-block">
+          <p class="sentence">I <b>commute</b> to London by train every morning.</p>
+        </div>
+
+        <div class="audio-row">
+          <div class="audio-pill">
+            <a class="replay-button" href="#play-word" onclick="return false;" aria-label="Ouvir palavra">
+              <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="29"></circle><path d="M26 20 L48 32 L26 44 Z"></path></svg>
+            </a>
+            <span class="audio-label">Palavra</span>
+          </div>
+          <div class="audio-pill">
+            <a class="replay-button" href="#play-sentence" onclick="return false;" aria-label="Ouvir frase">
+              <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="29"></circle><path d="M26 20 L48 32 L26 44 Z"></path></svg>
+            </a>
+            <span class="audio-label">Frase</span>
+          </div>
+        </div>
+
+        <hr class="divider">
+
+        <div class="definition-block">
+          <span class="section-label">Definition (EN)</span>
+          <div class="definition-en">To travel regularly between your home and your place of work.</div>
+        </div>
+
+        <details class="pt-spoiler">
+          <summary>Tradução (PT-BR)</summary>
+          <div class="pt-content">
+            <strong>Deslocar-se</strong> (ir e voltar do trabalho todos os dias).<br>
+            <em>"Eu vou trabalhar em Londres de trem todas as manhãs."</em>
+          </div>
+        </details>
+
+        <div class="media-frame">
+          <svg width="520" height="240" viewBox="0 0 520 240" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto;border-radius:12px;border:1px solid #252e40;display:block;margin:0 auto;">
+            <rect width="520" height="240" fill="#1b2434"/>
+            <circle cx="260" cy="100" r="34" fill="#25344d"/>
+            <text x="260" y="106" text-anchor="middle" fill="#a78bfa" font-family="sans-serif" font-size="14" font-weight="600">FRAME</text>
+            <text x="260" y="165" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="13">Screenshot do vídeo capturado pelo asbplayer</text>
+          </svg>
+        </div>
+
+        <div class="notes-block">
+          <span class="section-label">Notas</span>
+          <div>Verbo regular (<em>commuted</em>). Também usado como substantivo: <em>a long commute</em>.</div>
+        </div>
+
+        <div class="source-footer">BBC Learning English — Daily Routine in London</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let currentCard = "listening";
+    let currentSide = "front";
+
+    function render() {
+      document.querySelectorAll(".preview-pane").forEach((el) => el.classList.remove("active"));
+      document.getElementById(`pane-${currentCard}-${currentSide}`).classList.add("active");
+    }
+
+    document.querySelectorAll("[data-card]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("[data-card]").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentCard = btn.dataset.card;
+        render();
+      });
+    });
+
+    document.querySelectorAll("[data-side]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("[data-side]").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentSide = btn.dataset.side;
+        render();
+      });
+    });
+
+    document.querySelectorAll("[data-device]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("[data-device]").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById("viewport").classList.toggle("is-mobile", btn.dataset.device === "mobile");
+      });
+    });
+  </script>
+</body>
+</html>

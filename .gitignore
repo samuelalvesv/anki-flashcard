@@ -1,0 +1,37 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editores / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Anki (coleções locais e exports temporários)
+*.anki2
+*.anki2-wal
+*.anki2-shm
+*.colpkg
+*.apkg
+media.db2*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Logs e temporários
+*.log
+tmp/

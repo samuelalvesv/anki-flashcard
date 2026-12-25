@@ -1,0 +1,431 @@
+/* ==========================================================================
+   Inglês Imersão — AnkiWeb-first | Tema escuro exclusivo | Responsivo
+   Zero JS necessário • Compatível com AnkiWeb, Desktop, AnkiDroid, AnkiMobile
+   ========================================================================== */
+
+:root {
+  --bg-canvas: #0b0e14;
+  --bg-card: #141923;
+  --bg-surface: #1b2230;
+  --bg-surface-hover: #222b3c;
+  --border-subtle: #252e40;
+  --border-strong: #33415a;
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #8b9bb4;
+
+  --accent-listening: #38bdf8;
+  --accent-listening-bg: rgba(56, 189, 248, 0.14);
+  --accent-recognition: #a78bfa;
+  --accent-recognition-bg: rgba(167, 139, 250, 0.14);
+  --accent-uk: #94a3b8;
+  --accent-uk-bg: rgba(148, 163, 184, 0.12);
+
+  --highlight-text: #fbbf24;
+  --highlight-bg: rgba(251, 191, 36, 0.14);
+
+  --radius-card: 18px;
+  --radius-inner: 12px;
+  --radius-pill: 999px;
+
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter,
+    "Helvetica Neue", Arial, sans-serif;
+  --font-ipa: "Charis SIL", "Doulos SIL", "DejaVu Sans", "Lucida Sans Unicode",
+    "Segoe UI", system-ui, sans-serif;
+}
+
+/* Força tema escuro em qualquer plataforma (incluindo shell claro do AnkiWeb) */
+html,
+body,
+#qa,
+.card {
+  background-color: var(--bg-canvas) !important;
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.card {
+  min-height: 100%;
+  padding: 20px 14px 28px;
+  text-align: left;
+  line-height: 1.55;
+  font-size: 16px;
+}
+
+.anki-card,
+.anki-card * {
+  box-sizing: border-box;
+}
+
+.anki-card {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card);
+  padding: 24px 24px 22px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.42);
+}
+
+/* ---------- Barra superior (badges) ---------- */
+
+.card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  line-height: 1.2;
+}
+
+.badge--listening {
+  color: var(--accent-listening);
+  background-color: var(--accent-listening-bg);
+}
+
+.badge--recognition {
+  color: var(--accent-recognition);
+  background-color: var(--accent-recognition-bg);
+}
+
+.badge--accent {
+  color: var(--accent-uk);
+  background-color: var(--accent-uk-bg);
+}
+
+/* ---------- Frente: Listening ---------- */
+
+.listening-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 28px 12px 22px;
+}
+
+.audio-hero {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.audio-hero .replay-button {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background-color: var(--accent-listening-bg);
+  border: 1.5px solid var(--accent-listening);
+  box-shadow: 0 0 0 6px rgba(56, 189, 248, 0.07);
+}
+
+.audio-hero .replay-button:hover,
+.audio-hero .replay-button:focus-visible {
+  background-color: rgba(56, 189, 248, 0.24);
+  transform: scale(1.04);
+}
+
+.audio-hero .replay-button svg {
+  width: 34px;
+  height: 34px;
+}
+
+.prompt-hint {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  max-width: 320px;
+}
+
+/* ---------- Palavra + IPA ---------- */
+
+.word-block {
+  text-align: center;
+  margin-bottom: 14px;
+}
+
+.word {
+  margin: 0;
+  font-size: clamp(1.65rem, 4.5vw, 2.2rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  color: var(--text-primary);
+  word-break: break-word;
+}
+
+.ipa {
+  margin: 6px 0 0;
+  font-family: var(--font-ipa);
+  font-size: 1rem;
+  color: var(--accent-listening);
+  letter-spacing: 0.01em;
+}
+
+/* ---------- Frase em contexto ---------- */
+
+.sentence-block {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-inner);
+  padding: 14px 16px;
+  margin-top: 12px;
+}
+
+.sentence {
+  margin: 0;
+  font-size: clamp(1.02rem, 2.8vw, 1.15rem);
+  line-height: 1.6;
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+.sentence b,
+.sentence strong,
+.sentence mark {
+  color: var(--highlight-text);
+  background-color: var(--highlight-bg);
+  font-weight: 600;
+  padding: 1px 5px;
+  border-radius: 5px;
+}
+
+/* ---------- Controles de áudio ---------- */
+
+.audio-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.audio-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 14px;
+  padding: 6px 14px 6px 8px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-pill);
+  color: var(--text-secondary);
+  font-size: 0.84rem;
+  font-weight: 500;
+}
+
+.audio-label {
+  user-select: none;
+}
+
+/* Botão nativo de áudio do Anki (Desktop, Mobile e AnkiWeb) */
+.replay-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: var(--bg-surface-hover);
+  border: 1px solid var(--border-strong);
+  color: var(--text-primary);
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.12s ease;
+  vertical-align: middle;
+}
+
+.replay-button:hover,
+.replay-button:focus-visible {
+  background-color: var(--accent-listening-bg);
+  border-color: var(--accent-listening);
+  outline: none;
+}
+
+.replay-button svg {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+.replay-button svg circle {
+  fill: transparent !important;
+  stroke: transparent !important;
+}
+
+.replay-button svg path {
+  fill: var(--text-primary) !important;
+}
+
+/* ---------- Divisor ---------- */
+
+.divider {
+  border: 0;
+  height: 1px;
+  background-color: var(--border-subtle);
+  margin: 20px 0 18px;
+}
+
+/* ---------- Definição principal (EN simples A1–A2) ---------- */
+
+.definition-block {
+  margin-bottom: 14px;
+}
+
+.section-label {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.definition-en {
+  margin: 0;
+  font-size: clamp(1rem, 2.6vw, 1.08rem);
+  line-height: 1.6;
+  color: var(--text-primary);
+}
+
+/* ---------- Tradução PT-BR recolhida por padrão (<details>) ---------- */
+
+.pt-spoiler {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-inner);
+  margin-top: 14px;
+  overflow: hidden;
+}
+
+.pt-spoiler summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 14px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.pt-spoiler summary::-webkit-details-marker {
+  display: none;
+}
+
+.pt-spoiler summary::before {
+  content: "▸";
+  display: inline-block;
+  font-size: 0.9rem;
+  color: var(--accent-listening);
+  transition: transform 0.18s ease;
+}
+
+.pt-spoiler[open] summary::before {
+  transform: rotate(90deg);
+}
+
+.pt-spoiler summary:hover {
+  background-color: var(--bg-surface-hover);
+  color: var(--text-primary);
+}
+
+.pt-content {
+  padding: 0 14px 14px 30px;
+  font-size: 0.98rem;
+  line-height: 1.55;
+  color: var(--text-primary);
+  border-top: 1px solid var(--border-subtle);
+  padding-top: 12px;
+}
+
+/* ---------- Imagem (somente no verso) ---------- */
+
+.media-frame {
+  margin-top: 16px;
+  text-align: center;
+}
+
+.media-frame img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 280px;
+  width: auto;
+  height: auto;
+  border-radius: var(--radius-inner);
+  border: 1px solid var(--border-subtle);
+  object-fit: contain;
+}
+
+/* ---------- Notas opcionais ---------- */
+
+.notes-block {
+  margin-top: 16px;
+  padding: 12px 14px;
+  background-color: rgba(148, 163, 184, 0.06);
+  border-left: 3px solid var(--border-strong);
+  border-radius: 0 var(--radius-inner) var(--radius-inner) 0;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
+/* ---------- Rodapé (Fonte) ---------- */
+
+.source-footer {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-subtle);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  text-align: right;
+  word-break: break-word;
+}
+
+/* ---------- Ajustes responsivos (Mobile) ---------- */
+
+@media (max-width: 520px) {
+  .card {
+    padding: 12px 10px 22px;
+  }
+
+  .anki-card {
+    padding: 18px 16px 18px;
+    border-radius: 14px;
+  }
+
+  .listening-stage {
+    padding: 22px 8px 16px;
+  }
+
+  .sentence-block {
+    padding: 12px 13px;
+  }
+
+  .media-frame img {
+    max-height: 220px;
+  }
+}
