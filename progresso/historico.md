@@ -14,3 +14,5 @@ Registro cronológico de materiais consumidos e sessões realizadas para consult
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
 | 2026-12-25 | `Shadowing` | [American English File — AEF 001: Rob Checks In (Level 1 / A1)](https://www.listeninenglish.com/aef-001.php) | `US` | 15 min | 0 | Primeira sessão de shadowing registrada; diálogo de check-in em hotel. |
 | 2026-12-25 | `Comprehensible Input` | [EnglishSponge #1141 — Things That Are Brown](https://englishsponge.com/video/1141-things-that-are-brown) | `CA` | 4 min | 0 | Sessão de comprehensible input na plataforma EnglishSponge. |
+| 2026-12-26 | `Shadowing` | [American English File — AEF 002: Jenny Makes a Reservation (Level 1 / A1)](https://www.listeninenglish.com/aef-002.php) | `US` | 30 min | 0 | Shadowing + exercícios da lição; diálogo de reserva em restaurante. |
+| 2026-12-26 | `Comprehensible Input` | [EnglishSponge #1140 — Things That Are Pink](https://englishsponge.com/video/1140-things-that-are-pink) | `CA` | 5 min | 0 | Sessão de comprehensible input na plataforma EnglishSponge. |
