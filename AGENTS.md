@@ -31,6 +31,7 @@ Diretrizes do repositório `anki-flashcard` — sistema versionado e automatizad
 
 - **Navegador (Chrome):** `asbplayer` (frase + áudio da frase + screenshot) + `Yomitan` (dicionário popup + definição + IPA + áudio da palavra).
 - **Ponte no Anki:** `AnkiConnect` (`2055492159`, porta `8765`) para as extensões do Chrome + `AnkiMCP` (`124672614`, porta `3141`) para operação e enriquecimento via agente.
+- **Ciclo de vida das notas (tags):** toda nota minerada entra com `env::dev`; após enriquecimento e revisão via `AnkiMCP`, a tag é promovida para `env::prod`.
 
 ## Recursos do Anki
 

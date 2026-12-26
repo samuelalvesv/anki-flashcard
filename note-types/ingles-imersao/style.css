@@ -353,12 +353,11 @@ body,
 }
 
 .pt-content {
-  padding: 0 14px 14px 30px;
+  padding: 12px 14px 14px 30px;
   font-size: 0.98rem;
   line-height: 1.55;
   color: var(--text-primary);
   border-top: 1px solid var(--border-subtle);
-  padding-top: 12px;
 }
 
 /* ---------- Imagem (somente no verso) ---------- */

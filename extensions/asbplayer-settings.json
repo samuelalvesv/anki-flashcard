@@ -1,0 +1,1511 @@
+{
+  "recipes": [],
+  "activeRecipeId": null,
+  "ankiConnectUrl": "http://127.0.0.1:8765",
+  "ankiRefreshBrowserAfterUpdate": false,
+  "deck": "Inglês",
+  "noteType": "Inglês Imersão",
+  "sentenceField": "Frase",
+  "definitionField": "DefinicaoEN",
+  "audioField": "AudioFrase",
+  "imageField": "Imagem",
+  "wordField": "Palavra",
+  "sourceField": "Fonte",
+  "urlField": "",
+  "track1Field": "",
+  "track2Field": "",
+  "track3Field": "",
+  "ankiFieldSettings": {
+    "audio": {
+      "display": true,
+      "order": 4
+    },
+    "definition": {
+      "display": true,
+      "order": 2
+    },
+    "image": {
+      "display": true,
+      "order": 5
+    },
+    "sentence": {
+      "display": true,
+      "order": 1
+    },
+    "source": {
+      "display": true,
+      "order": 6
+    },
+    "track1": {
+      "display": false,
+      "order": 8
+    },
+    "track2": {
+      "display": false,
+      "order": 9
+    },
+    "track3": {
+      "display": false,
+      "order": 10
+    },
+    "url": {
+      "display": true,
+      "order": 7
+    },
+    "word": {
+      "display": true,
+      "order": 3
+    }
+  },
+  "customAnkiFieldSettings": {},
+  "subtitleSize": 36,
+  "subtitleColor": "#ffffff",
+  "subtitleThickness": 700,
+  "subtitleOutlineThickness": 0,
+  "subtitleOutlineColor": "#000000",
+  "subtitleShadowThickness": 3,
+  "subtitleShadowColor": "#000000",
+  "subtitleBackgroundColor": "#000000",
+  "subtitleBackgroundOpacity": 0,
+  "subtitleFontFamily": "",
+  "subtitlePreview": "アあ安Aa",
+  "subtitleCustomStyles": [],
+  "subtitleBlur": false,
+  "subtitlePositionOffset": 75,
+  "topSubtitlePositionOffset": 75,
+  "subtitleAlignment": "bottom",
+  "subtitleAboveThumbnail": true,
+  "thumbnailPreview": false,
+  "subtitleTracksV2": [],
+  "subtitlesWidth": -1,
+  "subtitlesWidthUnit": "%",
+  "audioPaddingStart": 150,
+  "audioPaddingEnd": 350,
+  "maxImageWidth": 640,
+  "maxImageHeight": 0,
+  "mediaFragmentFormat": "jpeg",
+  "mediaFragmentTrimStart": 200,
+  "mediaFragmentTrimEnd": 200,
+  "mediaFragmentMaxClipLength": 10000,
+  "trimBlackBars": true,
+  "surroundingSubtitlesCountRadius": 2,
+  "surroundingSubtitlesTimeRadius": 10000,
+  "autoPausePreference": 2,
+  "autoPauseResumeMode": "manual",
+  "autoPauseResumeDelayMs": 300,
+  "autoPauseFixedDurationMs": 2000,
+  "autoPauseMinimumDurationMs": 1000,
+  "autoPauseMaximumDurationMs": 4000,
+  "autoPauseTimePerCharacterMs": 60,
+  "subtitleVisibility": "whenDue",
+  "subtitleTriggerStartOffset": 0,
+  "subtitleTriggerEndOffset": 0,
+  "subtitleTriggerGapEndOffset": 0,
+  "subtitleTriggerGapStartOffset": 0,
+  "seekableTracks": 1,
+  "autoCopyableTracks": 1,
+  "subtitleHtml": 0,
+  "seekDuration": 3,
+  "speedChangeStep": 0.1,
+  "playbackRate": 1,
+  "playbackRateNotificationEnabled": true,
+  "rememberPlaybackRate": false,
+  "fastForwardModePlaybackRate": 2.7,
+  "fastForwardPlaybackMinimumSkipIntervalMs": 500,
+  "repeatCountPreference": 0,
+  "repeatsBeforeShowingSubtitles": 0,
+  "rememberPlaybackModes": false,
+  "lastPlaybackModes": [
+    1
+  ],
+  "keyBindSet": {
+    "adjustOffsetToNextSubtitle": {
+      "keys": "⇧+right"
+    },
+    "adjustOffsetToPreviousSubtitle": {
+      "keys": "⇧+left"
+    },
+    "ankiExport": {
+      "keys": "⇧+⌃+X"
+    },
+    "copyCurrentSubtitle": {
+      "keys": ""
+    },
+    "copySubtitle": {
+      "keys": "⇧+⌃+Z"
+    },
+    "cycleAutoPauseResumeMode": {
+      "keys": ""
+    },
+    "cycleRecipesBackward": {
+      "keys": ""
+    },
+    "cycleRecipesForward": {
+      "keys": ""
+    },
+    "decreaseOffset": {
+      "keys": "⇧+⌃+right"
+    },
+    "decreasePlaybackRate": {
+      "keys": "⇧+⌃+["
+    },
+    "exportCard": {
+      "keys": ""
+    },
+    "increaseOffset": {
+      "keys": "⇧+⌃+left"
+    },
+    "increasePlaybackRate": {
+      "keys": "⇧+⌃+]"
+    },
+    "jumpToNextToken": {
+      "keys": "Q+E"
+    },
+    "jumpToNextTokenState0": {
+      "keys": ""
+    },
+    "jumpToNextTokenStatus0": {
+      "keys": ""
+    },
+    "jumpToNextTokenStatus1": {
+      "keys": ""
+    },
+    "jumpToNextTokenStatus2": {
+      "keys": ""
+    },
+    "jumpToNextTokenStatus3": {
+      "keys": ""
+    },
+    "jumpToNextTokenStatus4": {
+      "keys": ""
+    },
+    "jumpToNextTokenStatus5": {
+      "keys": ""
+    },
+    "jumpToPreviousToken": {
+      "keys": "Q+W"
+    },
+    "jumpToPreviousTokenState0": {
+      "keys": ""
+    },
+    "jumpToPreviousTokenStatus0": {
+      "keys": ""
+    },
+    "jumpToPreviousTokenStatus1": {
+      "keys": ""
+    },
+    "jumpToPreviousTokenStatus2": {
+      "keys": ""
+    },
+    "jumpToPreviousTokenStatus3": {
+      "keys": ""
+    },
+    "jumpToPreviousTokenStatus4": {
+      "keys": ""
+    },
+    "jumpToPreviousTokenStatus5": {
+      "keys": ""
+    },
+    "markHoveredToken0": {
+      "keys": "Q+0"
+    },
+    "markHoveredToken1": {
+      "keys": "Q+1"
+    },
+    "markHoveredToken2": {
+      "keys": "Q+2"
+    },
+    "markHoveredToken3": {
+      "keys": "Q+3"
+    },
+    "markHoveredToken4": {
+      "keys": "Q+4"
+    },
+    "markHoveredToken5": {
+      "keys": "Q+5"
+    },
+    "moveBottomSubtitlesDown": {
+      "keys": ""
+    },
+    "moveBottomSubtitlesUp": {
+      "keys": ""
+    },
+    "moveTopSubtitlesDown": {
+      "keys": ""
+    },
+    "moveTopSubtitlesUp": {
+      "keys": ""
+    },
+    "openStatistics": {
+      "keys": "Q+S"
+    },
+    "resetOffset": {
+      "keys": "⇧+⌃+down"
+    },
+    "seekBackward": {
+      "keys": "A"
+    },
+    "seekForward": {
+      "keys": "D"
+    },
+    "seekToBeginningOfCurrentSubtitle": {
+      "keys": "up"
+    },
+    "seekToNextSubtitle": {
+      "keys": "right"
+    },
+    "seekToPreviousSubtitle": {
+      "keys": "left"
+    },
+    "selectSubtitleTrack": {
+      "keys": "⇧+⌃+F"
+    },
+    "takeScreenshot": {
+      "keys": "⇧+⌃+V"
+    },
+    "toggleAsbplayerSubtitleTrack1": {
+      "keys": "W+1"
+    },
+    "toggleAsbplayerSubtitleTrack2": {
+      "keys": "W+2"
+    },
+    "toggleAsbplayerSubtitleTrack3": {
+      "keys": "W+3"
+    },
+    "toggleAutoPause": {
+      "keys": "⇧+P"
+    },
+    "toggleCondensedPlayback": {
+      "keys": "⇧+O"
+    },
+    "toggleFastForwardPlayback": {
+      "keys": "⇧+F"
+    },
+    "toggleHoveredTokenIgnored": {
+      "keys": "Q+I"
+    },
+    "togglePlay": {
+      "keys": "space"
+    },
+    "toggleRecipe1": {
+      "keys": ""
+    },
+    "toggleRecipe10": {
+      "keys": ""
+    },
+    "toggleRecipe2": {
+      "keys": ""
+    },
+    "toggleRecipe3": {
+      "keys": ""
+    },
+    "toggleRecipe4": {
+      "keys": ""
+    },
+    "toggleRecipe5": {
+      "keys": ""
+    },
+    "toggleRecipe6": {
+      "keys": ""
+    },
+    "toggleRecipe7": {
+      "keys": ""
+    },
+    "toggleRecipe8": {
+      "keys": ""
+    },
+    "toggleRecipe9": {
+      "keys": ""
+    },
+    "toggleRecording": {
+      "keys": "⇧+⌃+R"
+    },
+    "toggleRepeat": {
+      "keys": "⇧+R"
+    },
+    "toggleSidePanel": {
+      "keys": "`"
+    },
+    "toggleSubtitleVisibility": {
+      "keys": ""
+    },
+    "toggleSubtitles": {
+      "keys": "down"
+    },
+    "toggleVideoSubtitleTrack1": {
+      "keys": "1"
+    },
+    "toggleVideoSubtitleTrack2": {
+      "keys": "2"
+    },
+    "toggleVideoSubtitleTrack3": {
+      "keys": "3"
+    },
+    "unblurAsbplayerTrack1": {
+      "keys": "B+1"
+    },
+    "unblurAsbplayerTrack2": {
+      "keys": "B+2"
+    },
+    "unblurAsbplayerTrack3": {
+      "keys": "B+3"
+    },
+    "updateLastCard": {
+      "keys": "⇧+⌃+U"
+    }
+  },
+  "recordWithAudioPlayback": true,
+  "preferMp3": true,
+  "alwaysUseSubtitleForSentence": false,
+  "updateLastCardSentenceForSameSubtitle": false,
+  "tabName": "asbplayer",
+  "miningHistoryStorageLimit": 25,
+  "clickToMineDefaultAction": 2,
+  "postMiningPlaybackState": 0,
+  "updateLastCardForSameSubtitle": false,
+  "themeType": "dark",
+  "videoSubtitleSplitBehavior": "rememberSplitPosition",
+  "showSubtitleListMiningButton": true,
+  "subtitleListTimestampDisplay": "startAndEnd",
+  "copyToClipboardOnMine": false,
+  "rememberSubtitleOffset": true,
+  "lastSubtitleOffset": 0,
+  "autoCopyCurrentSubtitle": false,
+  "alwaysPlayOnSubtitleRepeat": true,
+  "subtitleRegexFilter": "",
+  "subtitleRegexFilterTextReplacement": "",
+  "convertNetflixRuby": false,
+  "language": "en",
+  "customAnkiFields": {},
+  "tags": [
+    "env::dev"
+  ],
+  "imageBasedSubtitleScaleFactor": 1,
+  "streamingAppUrl": "https://app.asbplayer.dev",
+  "streamingDisplaySubtitles": true,
+  "streamingRecordMedia": true,
+  "streamingTakeScreenshot": true,
+  "streamingCleanScreenshot": true,
+  "streamingCropScreenshot": true,
+  "streamingSubsDragAndDrop": true,
+  "streamingAutoSync": false,
+  "streamingAutoSyncPromptOnFailure": false,
+  "streamingLastLanguagesSynced": {},
+  "streamingCondensedPlaybackMinimumSkipIntervalMs": 1000,
+  "streamingScreenshotDelay": 0,
+  "streamingMediaFragmentFormat": "jpeg",
+  "streamingAnimatedImageFps": 10,
+  "streamingAnimatedImageQuality": 0.85,
+  "streamingSubtitleListPreference": "noSubtitleList",
+  "streamingEnableOverlay": true,
+  "webSocketClientEnabled": false,
+  "webSocketServerUrl": "ws://127.0.0.1:8766/ws",
+  "pauseOnHoverMode": 0,
+  "lastSelectedAnkiExportMode": "default",
+  "dictionaryTracks": [
+    {
+      "dictionaryAnkiDecks": [],
+      "dictionaryAnkiMatureCutoff": 21,
+      "dictionaryAnkiSentenceFields": [],
+      "dictionaryAnkiSentenceTokenMatchStrategy": "EXACT_FORM_COLLECTED",
+      "dictionaryAnkiTreatSuspended": "NORMAL",
+      "dictionaryAnkiWordFields": [],
+      "dictionaryAutoGenerateStatistics": false,
+      "dictionaryCollectWords": false,
+      "dictionaryColorizeFullyKnownTokens": false,
+      "dictionaryColorizeOnHoverOnly": false,
+      "dictionaryColorizeSubtitles": false,
+      "dictionaryDisplayIgnoredTokenReadings": false,
+      "dictionaryHighlightOnHover": true,
+      "dictionaryMatchAcrossScripts": true,
+      "dictionaryPlaybackConfig": {
+        "autoPause": {
+          "onStates": [
+            {
+              "enabled": false
+            }
+          ],
+          "onStatuses": [
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            }
+          ],
+          "rules": {
+            "maxFrequency": 0,
+            "maxWords": 0,
+            "minFrequency": 0,
+            "minWords": 0
+          }
+        },
+        "condensed": {
+          "onStates": [
+            {
+              "enabled": false
+            }
+          ],
+          "onStatuses": [
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            }
+          ],
+          "rules": {
+            "maxFrequency": 0,
+            "maxWords": 0,
+            "minFrequency": 0,
+            "minWords": 0
+          }
+        },
+        "fastForward": {
+          "onStates": [
+            {
+              "enabled": false
+            }
+          ],
+          "onStatuses": [
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            }
+          ],
+          "rateByComprehension": {
+            "enabled": false,
+            "minimumPercent": 60
+          },
+          "rules": {
+            "maxFrequency": 0,
+            "maxWords": 0,
+            "minFrequency": 0,
+            "minWords": 0
+          }
+        },
+        "repeat": {
+          "onStates": [
+            {
+              "enabled": false
+            }
+          ],
+          "onStatuses": [
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            }
+          ],
+          "rules": {
+            "maxFrequency": 0,
+            "maxWords": 0,
+            "minFrequency": 0,
+            "minWords": 0
+          }
+        },
+        "selectOnPause": {
+          "onStates": [
+            {
+              "enabled": false
+            }
+          ],
+          "onStatuses": [
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            }
+          ]
+        },
+        "wordVisibility": {
+          "hideWordsIndividuallyUntilThreshold": true,
+          "onStates": [
+            {
+              "enabled": false
+            }
+          ],
+          "onStatuses": [
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            }
+          ],
+          "rules": {
+            "maxFrequency": 0,
+            "maxWords": 0,
+            "minFrequency": 0,
+            "minWords": 0
+          },
+          "wholeSubtitleMatchThreshold": 1
+        }
+      },
+      "dictionaryTokenAnnotationConfig": {
+        "colorizeEnabled": false,
+        "onStates": [
+          {
+            "frequency": false,
+            "gloss": false,
+            "pitchAccent": false,
+            "reading": false
+          }
+        ],
+        "onStatuses": [
+          {
+            "frequency": false,
+            "gloss": false,
+            "pitchAccent": false,
+            "reading": false
+          },
+          {
+            "frequency": false,
+            "gloss": false,
+            "pitchAccent": false,
+            "reading": false
+          },
+          {
+            "frequency": false,
+            "gloss": false,
+            "pitchAccent": false,
+            "reading": false
+          },
+          {
+            "frequency": false,
+            "gloss": false,
+            "pitchAccent": false,
+            "reading": false
+          },
+          {
+            "frequency": false,
+            "gloss": false,
+            "pitchAccent": false,
+            "reading": false
+          },
+          {
+            "frequency": false,
+            "gloss": false,
+            "pitchAccent": false,
+            "reading": false
+          }
+        ],
+        "subtitlePlayer": {
+          "color": {
+            "hoverPerToken": false,
+            "onHoverEnabled": false,
+            "size": 1
+          },
+          "frequency": {
+            "hoverPerToken": false,
+            "onHoverEnabled": false,
+            "size": 0.5
+          },
+          "gloss": {
+            "hoverPerToken": false,
+            "onHoverEnabled": true,
+            "size": 0.5
+          },
+          "pitchAccent": {
+            "hoverPerToken": false,
+            "onHoverEnabled": true,
+            "size": 0.1
+          },
+          "reading": {
+            "hoverPerToken": false,
+            "onHoverEnabled": false,
+            "size": 0.5
+          }
+        },
+        "video": {
+          "color": {
+            "hoverPerToken": false,
+            "onHoverEnabled": false,
+            "size": 1
+          },
+          "frequency": {
+            "hoverPerToken": false,
+            "onHoverEnabled": false,
+            "size": 0.3
+          },
+          "gloss": {
+            "hoverPerToken": false,
+            "onHoverEnabled": true,
+            "size": 0.5
+          },
+          "pitchAccent": {
+            "hoverPerToken": false,
+            "onHoverEnabled": true,
+            "size": 0.1
+          },
+          "reading": {
+            "hoverPerToken": false,
+            "onHoverEnabled": false,
+            "size": 0.5
+          }
+        }
+      },
+      "dictionaryTokenFrequencyAnnotation": "NEVER",
+      "dictionaryTokenMatchStrategy": "ANY_FORM_COLLECTED",
+      "dictionaryTokenMatchStrategyPriority": "EXACT",
+      "dictionaryTokenReadingAnnotation": "NEVER",
+      "dictionaryTokenStatusColors": [
+        "#FF0000",
+        "#FFA500",
+        "#FFFF00",
+        "#00FF00",
+        "#0000FF",
+        "#FFFFFF"
+      ],
+      "dictionaryTokenStatusConfig": [
+        {
+          "alpha": "FF",
+          "color": "#FF0000",
+          "display": true
+        },
+        {
+          "alpha": "FF",
+          "color": "#FFA500",
+          "display": true
+        },
+        {
+          "alpha": "FF",
+          "color": "#FFFF00",
+          "display": true
+        },
+        {
+          "alpha": "FF",
+          "color": "#00FF00",
+          "display": true
+        },
+        {
+          "alpha": "FF",
+          "color": "#0000FF",
+          "display": true
+        },
+        {
+          "alpha": "FF",
+          "color": "#FFFFFF",
+          "display": false
+        }
+      ],
+      "dictionaryTokenStyling": "UNDERLINE",
+      "dictionaryTokenStylingThickness": 3,
+      "dictionaryYomitanParser": "scanning-parser",
+      "dictionaryYomitanScanLength": 16,
+      "dictionaryYomitanUrl": "http://127.0.0.1:19633"
+    },
+    {
+      "dictionaryAnkiDecks": [],
+      "dictionaryAnkiMatureCutoff": 21,
+      "dictionaryAnkiSentenceFields": [],
+      "dictionaryAnkiSentenceTokenMatchStrategy": "EXACT_FORM_COLLECTED",
+      "dictionaryAnkiTreatSuspended": "NORMAL",
+      "dictionaryAnkiWordFields": [],
+      "dictionaryAutoGenerateStatistics": false,
+      "dictionaryCollectWords": false,
+      "dictionaryColorizeFullyKnownTokens": false,
+      "dictionaryColorizeOnHoverOnly": false,
+      "dictionaryColorizeSubtitles": false,
+      "dictionaryDisplayIgnoredTokenReadings": false,
+      "dictionaryHighlightOnHover": true,
+      "dictionaryMatchAcrossScripts": true,
+      "dictionaryPlaybackConfig": {
+        "autoPause": {
+          "onStates": [
+            {
+              "enabled": false
+            }
+          ],
+          "onStatuses": [
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            }
+          ],
+          "rules": {
+            "maxFrequency": 0,
+            "maxWords": 0,
+            "minFrequency": 0,
+            "minWords": 0
+          }
+        },
+        "condensed": {
+          "onStates": [
+            {
+              "enabled": false
+            }
+          ],
+          "onStatuses": [
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            }
+          ],
+          "rules": {
+            "maxFrequency": 0,
+            "maxWords": 0,
+            "minFrequency": 0,
+            "minWords": 0
+          }
+        },
+        "fastForward": {
+          "onStates": [
+            {
+              "enabled": false
+            }
+          ],
+          "onStatuses": [
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            }
+          ],
+          "rateByComprehension": {
+            "enabled": false,
+            "minimumPercent": 60
+          },
+          "rules": {
+            "maxFrequency": 0,
+            "maxWords": 0,
+            "minFrequency": 0,
+            "minWords": 0
+          }
+        },
+        "repeat": {
+          "onStates": [
+            {
+              "enabled": false
+            }
+          ],
+          "onStatuses": [
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            }
+          ],
+          "rules": {
+            "maxFrequency": 0,
+            "maxWords": 0,
+            "minFrequency": 0,
+            "minWords": 0
+          }
+        },
+        "selectOnPause": {
+          "onStates": [
+            {
+              "enabled": false
+            }
+          ],
+          "onStatuses": [
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            }
+          ]
+        },
+        "wordVisibility": {
+          "hideWordsIndividuallyUntilThreshold": true,
+          "onStates": [
+            {
+              "enabled": false
+            }
+          ],
+          "onStatuses": [
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            }
+          ],
+          "rules": {
+            "maxFrequency": 0,
+            "maxWords": 0,
+            "minFrequency": 0,
+            "minWords": 0
+          },
+          "wholeSubtitleMatchThreshold": 1
+        }
+      },
+      "dictionaryTokenAnnotationConfig": {
+        "colorizeEnabled": false,
+        "onStates": [
+          {
+            "frequency": false,
+            "gloss": false,
+            "pitchAccent": false,
+            "reading": false
+          }
+        ],
+        "onStatuses": [
+          {
+            "frequency": false,
+            "gloss": false,
+            "pitchAccent": false,
+            "reading": false
+          },
+          {
+            "frequency": false,
+            "gloss": false,
+            "pitchAccent": false,
+            "reading": false
+          },
+          {
+            "frequency": false,
+            "gloss": false,
+            "pitchAccent": false,
+            "reading": false
+          },
+          {
+            "frequency": false,
+            "gloss": false,
+            "pitchAccent": false,
+            "reading": false
+          },
+          {
+            "frequency": false,
+            "gloss": false,
+            "pitchAccent": false,
+            "reading": false
+          },
+          {
+            "frequency": false,
+            "gloss": false,
+            "pitchAccent": false,
+            "reading": false
+          }
+        ],
+        "subtitlePlayer": {
+          "color": {
+            "hoverPerToken": false,
+            "onHoverEnabled": false,
+            "size": 1
+          },
+          "frequency": {
+            "hoverPerToken": false,
+            "onHoverEnabled": false,
+            "size": 0.5
+          },
+          "gloss": {
+            "hoverPerToken": false,
+            "onHoverEnabled": true,
+            "size": 0.5
+          },
+          "pitchAccent": {
+            "hoverPerToken": false,
+            "onHoverEnabled": true,
+            "size": 0.1
+          },
+          "reading": {
+            "hoverPerToken": false,
+            "onHoverEnabled": false,
+            "size": 0.5
+          }
+        },
+        "video": {
+          "color": {
+            "hoverPerToken": false,
+            "onHoverEnabled": false,
+            "size": 1
+          },
+          "frequency": {
+            "hoverPerToken": false,
+            "onHoverEnabled": false,
+            "size": 0.3
+          },
+          "gloss": {
+            "hoverPerToken": false,
+            "onHoverEnabled": true,
+            "size": 0.5
+          },
+          "pitchAccent": {
+            "hoverPerToken": false,
+            "onHoverEnabled": true,
+            "size": 0.1
+          },
+          "reading": {
+            "hoverPerToken": false,
+            "onHoverEnabled": false,
+            "size": 0.5
+          }
+        }
+      },
+      "dictionaryTokenFrequencyAnnotation": "NEVER",
+      "dictionaryTokenMatchStrategy": "ANY_FORM_COLLECTED",
+      "dictionaryTokenMatchStrategyPriority": "EXACT",
+      "dictionaryTokenReadingAnnotation": "NEVER",
+      "dictionaryTokenStatusColors": [
+        "#FF0000",
+        "#FFA500",
+        "#FFFF00",
+        "#00FF00",
+        "#0000FF",
+        "#FFFFFF"
+      ],
+      "dictionaryTokenStatusConfig": [
+        {
+          "alpha": "FF",
+          "color": "#FF0000",
+          "display": true
+        },
+        {
+          "alpha": "FF",
+          "color": "#FFA500",
+          "display": true
+        },
+        {
+          "alpha": "FF",
+          "color": "#FFFF00",
+          "display": true
+        },
+        {
+          "alpha": "FF",
+          "color": "#00FF00",
+          "display": true
+        },
+        {
+          "alpha": "FF",
+          "color": "#0000FF",
+          "display": true
+        },
+        {
+          "alpha": "FF",
+          "color": "#FFFFFF",
+          "display": false
+        }
+      ],
+      "dictionaryTokenStyling": "UNDERLINE",
+      "dictionaryTokenStylingThickness": 3,
+      "dictionaryYomitanParser": "scanning-parser",
+      "dictionaryYomitanScanLength": 16,
+      "dictionaryYomitanUrl": "http://127.0.0.1:19633"
+    },
+    {
+      "dictionaryAnkiDecks": [],
+      "dictionaryAnkiMatureCutoff": 21,
+      "dictionaryAnkiSentenceFields": [],
+      "dictionaryAnkiSentenceTokenMatchStrategy": "EXACT_FORM_COLLECTED",
+      "dictionaryAnkiTreatSuspended": "NORMAL",
+      "dictionaryAnkiWordFields": [],
+      "dictionaryAutoGenerateStatistics": false,
+      "dictionaryCollectWords": false,
+      "dictionaryColorizeFullyKnownTokens": false,
+      "dictionaryColorizeOnHoverOnly": false,
+      "dictionaryColorizeSubtitles": false,
+      "dictionaryDisplayIgnoredTokenReadings": false,
+      "dictionaryHighlightOnHover": true,
+      "dictionaryMatchAcrossScripts": true,
+      "dictionaryPlaybackConfig": {
+        "autoPause": {
+          "onStates": [
+            {
+              "enabled": false
+            }
+          ],
+          "onStatuses": [
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            }
+          ],
+          "rules": {
+            "maxFrequency": 0,
+            "maxWords": 0,
+            "minFrequency": 0,
+            "minWords": 0
+          }
+        },
+        "condensed": {
+          "onStates": [
+            {
+              "enabled": false
+            }
+          ],
+          "onStatuses": [
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            }
+          ],
+          "rules": {
+            "maxFrequency": 0,
+            "maxWords": 0,
+            "minFrequency": 0,
+            "minWords": 0
+          }
+        },
+        "fastForward": {
+          "onStates": [
+            {
+              "enabled": false
+            }
+          ],
+          "onStatuses": [
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            }
+          ],
+          "rateByComprehension": {
+            "enabled": false,
+            "minimumPercent": 60
+          },
+          "rules": {
+            "maxFrequency": 0,
+            "maxWords": 0,
+            "minFrequency": 0,
+            "minWords": 0
+          }
+        },
+        "repeat": {
+          "onStates": [
+            {
+              "enabled": false
+            }
+          ],
+          "onStatuses": [
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            }
+          ],
+          "rules": {
+            "maxFrequency": 0,
+            "maxWords": 0,
+            "minFrequency": 0,
+            "minWords": 0
+          }
+        },
+        "selectOnPause": {
+          "onStates": [
+            {
+              "enabled": false
+            }
+          ],
+          "onStatuses": [
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            }
+          ]
+        },
+        "wordVisibility": {
+          "hideWordsIndividuallyUntilThreshold": true,
+          "onStates": [
+            {
+              "enabled": false
+            }
+          ],
+          "onStatuses": [
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            },
+            {
+              "enabled": false
+            }
+          ],
+          "rules": {
+            "maxFrequency": 0,
+            "maxWords": 0,
+            "minFrequency": 0,
+            "minWords": 0
+          },
+          "wholeSubtitleMatchThreshold": 1
+        }
+      },
+      "dictionaryTokenAnnotationConfig": {
+        "colorizeEnabled": false,
+        "onStates": [
+          {
+            "frequency": false,
+            "gloss": false,
+            "pitchAccent": false,
+            "reading": false
+          }
+        ],
+        "onStatuses": [
+          {
+            "frequency": false,
+            "gloss": false,
+            "pitchAccent": false,
+            "reading": false
+          },
+          {
+            "frequency": false,
+            "gloss": false,
+            "pitchAccent": false,
+            "reading": false
+          },
+          {
+            "frequency": false,
+            "gloss": false,
+            "pitchAccent": false,
+            "reading": false
+          },
+          {
+            "frequency": false,
+            "gloss": false,
+            "pitchAccent": false,
+            "reading": false
+          },
+          {
+            "frequency": false,
+            "gloss": false,
+            "pitchAccent": false,
+            "reading": false
+          },
+          {
+            "frequency": false,
+            "gloss": false,
+            "pitchAccent": false,
+            "reading": false
+          }
+        ],
+        "subtitlePlayer": {
+          "color": {
+            "hoverPerToken": false,
+            "onHoverEnabled": false,
+            "size": 1
+          },
+          "frequency": {
+            "hoverPerToken": false,
+            "onHoverEnabled": false,
+            "size": 0.5
+          },
+          "gloss": {
+            "hoverPerToken": false,
+            "onHoverEnabled": true,
+            "size": 0.5
+          },
+          "pitchAccent": {
+            "hoverPerToken": false,
+            "onHoverEnabled": true,
+            "size": 0.1
+          },
+          "reading": {
+            "hoverPerToken": false,
+            "onHoverEnabled": false,
+            "size": 0.5
+          }
+        },
+        "video": {
+          "color": {
+            "hoverPerToken": false,
+            "onHoverEnabled": false,
+            "size": 1
+          },
+          "frequency": {
+            "hoverPerToken": false,
+            "onHoverEnabled": false,
+            "size": 0.3
+          },
+          "gloss": {
+            "hoverPerToken": false,
+            "onHoverEnabled": true,
+            "size": 0.5
+          },
+          "pitchAccent": {
+            "hoverPerToken": false,
+            "onHoverEnabled": true,
+            "size": 0.1
+          },
+          "reading": {
+            "hoverPerToken": false,
+            "onHoverEnabled": false,
+            "size": 0.5
+          }
+        }
+      },
+      "dictionaryTokenFrequencyAnnotation": "NEVER",
+      "dictionaryTokenMatchStrategy": "ANY_FORM_COLLECTED",
+      "dictionaryTokenMatchStrategyPriority": "EXACT",
+      "dictionaryTokenReadingAnnotation": "NEVER",
+      "dictionaryTokenStatusColors": [
+        "#FF0000",
+        "#FFA500",
+        "#FFFF00",
+        "#00FF00",
+        "#0000FF",
+        "#FFFFFF"
+      ],
+      "dictionaryTokenStatusConfig": [
+        {
+          "alpha": "FF",
+          "color": "#FF0000",
+          "display": true
+        },
+        {
+          "alpha": "FF",
+          "color": "#FFA500",
+          "display": true
+        },
+        {
+          "alpha": "FF",
+          "color": "#FFFF00",
+          "display": true
+        },
+        {
+          "alpha": "FF",
+          "color": "#00FF00",
+          "display": true
+        },
+        {
+          "alpha": "FF",
+          "color": "#0000FF",
+          "display": true
+        },
+        {
+          "alpha": "FF",
+          "color": "#FFFFFF",
+          "display": false
+        }
+      ],
+      "dictionaryTokenStyling": "UNDERLINE",
+      "dictionaryTokenStylingThickness": 3,
+      "dictionaryYomitanParser": "scanning-parser",
+      "dictionaryYomitanScanLength": 16,
+      "dictionaryYomitanUrl": "http://127.0.0.1:19633"
+    }
+  ]
+}
