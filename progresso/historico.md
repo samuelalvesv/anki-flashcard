@@ -1,0 +1,16 @@
+# Histórico de Estudos
+
+Registro cronológico de materiais consumidos e sessões realizadas para consulta e análise futura de evolução (cruzamento com os testes semestrais em [evolucao.md](evolucao.md)).
+
+## Convenção de colunas
+
+- **Data:** `YYYY-MM-DD`
+- **Tipo:** `Shadowing` | `Comprehensible Input` | `Anki` | `Leitura` | `Conversação`
+- **Sotaque:** `UK` | `US` | `CA` | `AU` | `IE` | `Misto` | `-`
+
+## Registro
+
+| Data | Tipo | Recurso / Lição | Sotaque | Duração | Notas Anki | Observações |
+| :--- | :--- | :--- | :---: | :---: | :---: | :--- |
+| 2026-12-25 | `Shadowing` | [American English File — AEF 001: Rob Checks In (Level 1 / A1)](https://www.listeninenglish.com/aef-001.php) | `US` | 15 min | 0 | Primeira sessão de shadowing registrada; diálogo de check-in em hotel. |
+| 2026-12-25 | `Comprehensible Input` | [EnglishSponge #1141 — Things That Are Brown](https://englishsponge.com/video/1141-things-that-are-brown) | `CA` | 4 min | 0 | Sessão de comprehensible input na plataforma EnglishSponge. |

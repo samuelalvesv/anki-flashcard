@@ -13,7 +13,8 @@ Diretrizes do repositório `anki-flashcard` — sistema versionado e automatizad
 
 - **Baseline (24/12/2026 — [EF SET `ULFBNU`](https://cert.efset.org/pt/ULFBNU)):** **30/100 (A1 Iniciante)** — Leitura `29 (A1)`, Compreensão oral `30 (A1)`, Escrita `26 (A1)`, Conversação `33 (A2)`.
 - **Calibração das definições:** escrever definições em inglês curtas e diretas usando vocabulário simples (nível A1–A2 / *learner-friendly*), evitando termos acadêmicos na explicação; manter a tradução PT-BR recolhida como rede de segurança.
-- **Meta de evolução:** refazer o EF SET a cada **6 meses** (próximo: **24/06/2027**) e registrar o histórico e PDFs em `progresso/evolucao.md`.
+- **Meta de evolução:** refazer o EF SET a cada **6 meses** (próximo: **24/06/2027**) e registrar o histórico de testes e PDFs em `progresso/evolucao.md`.
+- **Histórico de estudos:** registrar lições, vídeos e sessões de *comprehensible input* e *shadowing* em `progresso/historico.md` para consulta e análise futura.
 
 ## Padrão de estudo
 
